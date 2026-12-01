@@ -60,4 +60,3 @@ MMDD(주차)/
 - 🔗 **사이트 바로가기**: [어디에 버리지?](https://script.google.com/macros/s/AKfycbx48DpEex2cOnabup7RqQGE-3v3QLjVbvMBuFptm8aGpmavUcXkpd-ZQFIhHIZ84Y4y/exec)
 - 🛠 **사용 기술**: HTML · CSS · JavaScript · Google Apps Script
 - 🤖 **AI 활용**: Claude (주제 추천 → 사이트 제작 → 배포 파일 작성)
-- 📑 **발표 자료**: [1202(14) 폴더](./1202%2814%29)
