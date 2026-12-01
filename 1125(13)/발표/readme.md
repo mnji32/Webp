@@ -1,10 +1,8 @@
 ## 🗑️ 어디에 버리지? — 자취생을 위한 분리배출 가이드
 > 자취를 처음 시작했거나 시작한 지 얼마 안 된 사람을 위한 분리수거 도우미 서비스
 
-- 🔗 **사이트 주소**: https://url.kr/lt9q8r
-
 <img width="290" height="290" alt="qr" src="https://github.com/user-attachments/assets/0fb149bc-79da-49ec-8710-8e46c87c2592" />
-
+- 🔗 **사이트 주소**: https://url.kr/lt9q8r
 
 - 🛠️ **사용 기술**: HTML, Tailwind CSS, JavaScript, Google Apps Script
 
